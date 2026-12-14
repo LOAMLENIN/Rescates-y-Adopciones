@@ -1,0 +1,459 @@
+
+/* =========================================
+   DESIGN SYSTEM - RESCATES Y ADOPCIONES
+   Actividad #5 - Unidad 3
+   Universidad Técnica de Manabí
+   ========================================= */
+
+
+/* 1. VARIABLES CSS Y PALETA CORPORATIVA */
+
+:root {
+    --color-primary: #166534;
+    --color-secondary: #475569;
+    --color-success: #15803d;
+    --color-danger: #b91c1c;
+    --color-warning: #facc15;
+
+    --color-background: #f8fafc;
+    --color-white: #ffffff;
+    --color-text: #1e293b;
+    --color-border: #cbd5e1;
+
+    --font-family: Arial, Helvetica, sans-serif;
+    --border-radius: 10px;
+    --spacing: 16px;
+
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+
+/* 2. CONFIGURACIÓN GENERAL Y MODELO DE CAJAS */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.3;
+}
+
+h2 {
+    color: var(--color-primary);
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+
+/* 3. ENCABEZADO PRINCIPAL */
+
+.header {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    margin: 0 0 10px;
+}
+
+.header p {
+    margin: 0;
+}
+
+
+/* 4. MENÚ DE NAVEGACIÓN */
+
+.nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: var(--color-secondary);
+    padding: 12px;
+}
+
+.nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: var(--border-radius);
+    transition: background-color 0.2s ease;
+}
+
+.nav a:hover {
+    background-color: var(--color-primary);
+}
+
+.nav a:focus {
+    outline: 3px solid var(--color-warning);
+    outline-offset: 2px;
+}
+
+
+/* 5. CONTENEDORES Y SECCIONES */
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.section {
+    background-color: var(--color-white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.section > h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-border);
+}
+
+
+/* 6. PALETA DE COLORES */
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(130px, 1fr)
+    );
+    gap: var(--spacing);
+}
+
+.color-sample {
+    padding: 25px 10px;
+    text-align: center;
+    color: var(--color-white);
+    font-weight: bold;
+    border-radius: var(--border-radius);
+}
+
+.color-primary {
+    background-color: var(--color-primary);
+}
+
+.color-secondary {
+    background-color: var(--color-secondary);
+}
+
+.color-success {
+    background-color: var(--color-success);
+}
+
+.color-danger {
+    background-color: var(--color-danger);
+}
+
+.color-warning {
+    background-color: var(--color-warning);
+    color: var(--color-text);
+}
+
+
+/* 7. COMPONENTES DE BOTONES */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Clase base reutilizable */
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border: none;
+    border-radius: var(--border-radius);
+    color: var(--color-white);
+    font-weight: bold;
+    cursor: pointer;
+    min-height: 44px;
+    transition: background-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* Botón primario */
+
+.btn-primary {
+    background-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: #14532d;
+}
+
+/* Botón secundario */
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: #334155;
+}
+
+/* Botón de peligro */
+
+.btn-danger {
+    background-color: var(--color-danger);
+}
+
+.btn-danger:hover {
+    background-color: #991b1b;
+}
+
+/* Estado de foco accesible */
+
+.btn:focus {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+
+/* 8. COMPONENTES DE FORMULARIOS */
+
+.form {
+    max-width: 650px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group > label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #64748b;
+    border-radius: var(--border-radius);
+    background-color: var(--color-white);
+    color: var(--color-text);
+    min-height: 44px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* Selector avanzado de atributos */
+
+input[type="text"]::placeholder {
+    color: #64748b;
+}
+
+/* Estado de interacción */
+
+.form-control:hover {
+    border-color: var(--color-primary);
+}
+
+.form-control:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(22, 101, 52, 0.15);
+}
+
+
+/* 9. TARJETAS DE ANIMALES */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(230px, 1fr)
+    );
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: var(--color-primary);
+    margin: 10px 0;
+}
+
+.card p {
+    margin: 5px 0;
+}
+
+.card .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+.card .badge {
+    margin: 15px 0;
+}
+
+.animal-icon {
+    width: 100%;
+    font-size: 65px;
+    text-align: center;
+    padding: 15px;
+    background-color: #dcfce7;
+    border-radius: var(--border-radius);
+}
+
+
+/* 10. ALERTAS Y BADGES */
+
+.badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Clase base reutilizable */
+
+.badge {
+    display: inline-block;
+    padding: 6px 15px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Urgencia alta */
+
+.badge-high {
+    background-color: var(--color-danger);
+    color: var(--color-white);
+}
+
+/* Urgencia media */
+
+.badge-medium {
+    background-color: var(--color-warning);
+    color: var(--color-text);
+}
+
+/* Urgencia baja */
+
+.badge-low {
+    background-color: var(--color-success);
+    color: var(--color-white);
+}
+
+
+/* 11. PIE DE PÁGINA */
+
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+
+/* 12. DISEÑO RESPONSIVE - TABLET */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .section {
+        padding: 18px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* 13. DISEÑO RESPONSIVE - CELULARES */
+
+@media (max-width: 480px) {
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .color-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section {
+        padding: 15px;
+    }
+}
+
+
+/* 14. ACCESIBILIDAD Y MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none;
+    }
+}
