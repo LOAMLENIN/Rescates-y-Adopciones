@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de componentes UI del Sistema de Control de Rescates y Adopciones">
+    <title>UI Kit | Rescates y Adopciones</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+
+    <!-- Encabezado principal -->
+    <header class="header">
+        <h1>Sistema de Control de Rescates y Adopciones</h1>
+        <p>Biblioteca de Componentes UI - Design System</p>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav class="nav" aria-label="Navegación de componentes">
+        <a href="#colores">Colores</a>
+        <a href="#botones">Botones</a>
+        <a href="#formularios">Formularios</a>
+        <a href="#tarjetas">Tarjetas</a>
+        <a href="#alertas">Alertas</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- Presentación del Design System -->
+        <section class="section">
+            <h2>Design System</h2>
+            <p>
+                Biblioteca de componentes visuales reutilizables,
+                desarrollada con HTML5 y CSS3 puro para establecer
+                una identidad gráfica consistente, accesible y
+                adaptable en el sistema de rescates y adopciones.
+            </p>
+        </section>
+
+        <!-- Paleta de colores corporativa -->
+        <section id="colores" class="section">
+            <h2>1. Paleta de colores</h2>
+            <p>Colores oficiales propuestos para el sistema.</p>
+
+            <div class="color-grid">
+                <div class="color-sample color-primary">
+                    Primario
+                </div>
+
+                <div class="color-sample color-secondary">
+                    Secundario
+                </div>
+
+                <div class="color-sample color-success">
+                    Éxito
+                </div>
+
+                <div class="color-sample color-danger">
+                    Error
+                </div>
+
+                <div class="color-sample color-warning">
+                    Advertencia
+                </div>
+            </div>
+        </section>
+
+        <!-- Componentes de botones -->
+        <section id="botones" class="section">
+            <h2>2. Botones</h2>
+            <p>
+                Botones reutilizables con estados de interacción
+                hover y focus.
+            </p>
+
+            <div class="button-group">
+                <button type="button" class="btn btn-primary">
+                    Reportar rescate
+                </button>
+
+                <button type="button" class="btn btn-secondary">
+                    Ver detalles
+                </button>
+
+                <button type="button" class="btn btn-danger">
+                    Eliminar
+                </button>
+            </div>
+        </section>
+
+        <!-- Componentes de formularios -->
+        <section id="formularios" class="section">
+            <h2>3. Formularios</h2>
+            <p>Campos de entrada y selección de información.</p>
+
+            <form class="form">
+
+                <div class="form-group">
+                    <label for="nombre">Nombre del animal</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        class="form-control"
+                        placeholder="Ingrese el nombre"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="especie">Tipo de animal</label>
+                    <select
+                        id="especie"
+                        name="especie"
+                        class="form-control"
+                        required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ubicacion">Ubicación del rescate</label>
+                    <input
+                        type="text"
+                        id="ubicacion"
+                        name="ubicacion"
+                        class="form-control"
+                        placeholder="Ingrese la ubicación"
+                        required>
+                </div>
+
+                <button type="reset" class="btn btn-secondary">
+                    Limpiar formulario
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Tarjetas de animales rescatados -->
+        <section id="tarjetas" class="section">
+            <h2>4. Tarjetas de animales</h2>
+            <p>Ejemplos de tarjetas reutilizables de rescates.</p>
+
+            <div class="card-grid">
+
+                <article class="card">
+                    <div class="animal-icon" aria-hidden="true">🐶</div>
+                    <h3>Max</h3>
+                    <p><strong>Especie:</strong> Perro</p>
+                    <p><strong>Edad:</strong> 2 años</p>
+                    <p><strong>Estado:</strong> En recuperación</p>
+
+                    <span class="badge badge-high">
+                        Urgencia alta
+                    </span>
+
+                    <button type="button" class="btn btn-primary">
+                        Ver información
+                    </button>
+                </article>
+
+                <article class="card">
+                    <div class="animal-icon" aria-hidden="true">🐱</div>
+                    <h3>Luna</h3>
+                    <p><strong>Especie:</strong> Gato</p>
+                    <p><strong>Edad:</strong> 1 año</p>
+                    <p><strong>Estado:</strong> En observación</p>
+
+                    <span class="badge badge-medium">
+                        Urgencia media
+                    </span>
+
+                    <button type="button" class="btn btn-primary">
+                        Ver información
+                    </button>
+                </article>
+
+                <article class="card">
+                    <div class="animal-icon" aria-hidden="true">🐕</div>
+                    <h3>Rocky</h3>
+                    <p><strong>Especie:</strong> Perro</p>
+                    <p><strong>Edad:</strong> 3 años</p>
+                    <p><strong>Estado:</strong> Disponible para adopción</p>
+
+                    <span class="badge badge-low">
+                        Urgencia baja
+                    </span>
+
+                    <button type="button" class="btn btn-primary">
+                        Ver información
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Etiquetas de urgencia -->
+        <section id="alertas" class="section">
+            <h2>5. Alertas y Badges</h2>
+            <p>Etiquetas visuales para identificar la urgencia de un rescate.</p>
+
+            <div class="badge-group">
+                <span class="badge badge-high">Alta</span>
+                <span class="badge badge-medium">Media</span>
+                <span class="badge badge-low">Baja</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <p>Universidad Técnica de Manabí</p>
+        <p>Carrera de Tecnologías de la Información</p>
+        <p>Desarrollo de Sistemas Informáticos - Unidad 3</p>
+        <p>Actividad #5 - Design System - 2026</p>
+    </footer>
+
+</body>
+</html>
