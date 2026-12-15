@@ -7,17 +7,20 @@
           content="width=device-width, initial-scale=1.0">
     <meta name="description"
           content="Listado de rescates de animales">
+
     <title>Rescates Registrados - Rescates y Adopciones</title>
+
     <link rel="stylesheet" href="ui-kit/style.css">
     <link rel="stylesheet" href="ui-kit/layout.css">
 </head>
 
 <body>
-    <header>
+
+    <header class="header">
         <h1>Sistema de Control de Rescates y Adopciones</h1>
         <p>Consulta de rescates registrados</p>
 
-        <nav aria-label="Navegación principal">
+        <nav class="nav" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="reportar.html">Reportar rescate</a></li>
@@ -26,91 +29,140 @@
         </nav>
     </header>
 
-    <main>
-        <section>
+    <main class="container">
+
+        <section class="section">
+
             <h2>Listado de rescates</h2>
+
             <p>
                 A continuación se presentan los rescates
                 registrados como ejemplo en el sistema.
             </p>
 
-            <table>
-                <caption>
-                    Registro de rescates de animales
-                </caption>
+            <div class="table-responsive">
 
-                <thead>
-                    <tr>
-                        <th scope="col">ID</th>
-                        <th scope="col">Animal</th>
-                        <th scope="col">Especie</th>
-                        <th scope="col">Ubicación</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
+                <table>
+                    <caption>
+                        Registro de rescates de animales
+                    </caption>
 
-                <tbody>
-                    <tr>
-                        <td>001</td>
-                        <td>Max</td>
-                        <td>Perro</td>
-                        <td>Portoviejo</td>
-                        <td>Rescatado</td>
-                    </tr>
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Animal</th>
+                            <th scope="col">Especie</th>
+                            <th scope="col">Ubicación</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
 
-                    <tr>
-                        <td>002</td>
-                        <td>Luna</td>
-                        <td>Gato</td>
-                        <td>Manta</td>
-                        <td>En adopción</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>Max</td>
+                            <td>Perro</td>
+                            <td>Portoviejo</td>
+                            <td>
+                                <span class="badge badge-low">
+                                    Rescatado
+                                </span>
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <td>003</td>
-                        <td>Sin nombre</td>
-                        <td>Perro</td>
-                        <td>Chone</td>
-                        <td>Pendiente</td>
-                    </tr>
-                </tbody>
-            </table>
+                        <tr>
+                            <td>002</td>
+                            <td>Luna</td>
+                            <td>Gato</td>
+                            <td>Manta</td>
+                            <td>
+                                <span class="badge badge-medium">
+                                    En adopción
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>003</td>
+                            <td>Sin nombre</td>
+                            <td>Perro</td>
+                            <td>Chone</td>
+                            <td>
+                                <span class="badge badge-high">
+                                    Pendiente
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
         </section>
 
-        <section>
+        <section class="section">
+
             <h2>Estados de los rescates</h2>
 
-            <article>
-                <h3>Pendiente</h3>
-                <p>
-                    El animal necesita atención
-                    y todavía no ha sido rescatado.
-                </p>
-            </article>
+            <div class="card-grid">
 
-            <article>
-                <h3>Rescatado</h3>
-                <p>
-                    El animal fue rescatado
-                    y se encuentra a salvo.
-                </p>
-            </article>
+                <article class="card">
 
-            <article>
-                <h3>En adopción</h3>
-                <p>
-                    El animal está disponible
-                    para encontrar un nuevo hogar.
-                </p>
-            </article>
+                    <span class="badge badge-high">
+                        Pendiente
+                    </span>
+
+                    <h3>Pendiente</h3>
+
+                    <p>
+                        El animal necesita atención
+                        y todavía no ha sido rescatado.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="badge badge-low">
+                        Rescatado
+                    </span>
+
+                    <h3>Rescatado</h3>
+
+                    <p>
+                        El animal fue rescatado
+                        y se encuentra a salvo.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="badge badge-medium">
+                        En adopción
+                    </span>
+
+                    <h3>En adopción</h3>
+
+                    <p>
+                        El animal está disponible
+                        para encontrar un nuevo hogar.
+                    </p>
+
+                </article>
+
+            </div>
+
         </section>
+
     </main>
 
-    <footer>
+    <footer class="footer">
         <p>
             Sistema de Control de Rescates y Adopciones
-            - Unidad 2
+            - Unidad 3 - Actividad 6
         </p>
     </footer>
+
 </body>
 </html>

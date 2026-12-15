@@ -7,17 +7,20 @@
           content="width=device-width, initial-scale=1.0">
     <meta name="description"
           content="Sistema de Control de Rescates y Adopciones">
+
     <title>Inicio - Rescates y Adopciones</title>
+
     <link rel="stylesheet" href="ui-kit/style.css">
     <link rel="stylesheet" href="ui-kit/layout.css">
 </head>
 
 <body>
-    <header>
+
+    <header class="header">
         <h1>Sistema de Control de Rescates y Adopciones</h1>
         <p>Protegiendo vidas, construyendo hogares.</p>
 
-        <nav aria-label="Navegación principal">
+        <nav class="nav" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="reportar.html">Reportar rescate</a></li>
@@ -26,9 +29,11 @@
         </nav>
     </header>
 
-    <main>
-        <section>
+    <main class="container">
+
+        <section class="section">
             <h2>Bienvenidos a nuestro sistema</h2>
+
             <p>
                 Esta plataforma permite gestionar reportes
                 de rescates de animales y consultar
@@ -36,29 +41,45 @@
             </p>
         </section>
 
-        <section>
+        <section class="section">
             <h2>Servicios disponibles</h2>
 
-            <article>
-                <h3>Reportar un rescate</h3>
-                <p>
-                    Registra información sobre animales
-                    que necesitan ayuda.
-                </p>
-                <a href="reportar.html">Crear reporte</a>
-            </article>
+            <div class="card-grid">
 
-            <article>
-                <h3>Consultar rescates</h3>
-                <p>
-                    Consulta los rescates registrados
-                    y sus respectivos estados.
-                </p>
-                <a href="rescates.html">Ver listado</a>
-            </article>
+                <article class="card">
+                    <h3>Reportar un rescate</h3>
+
+                    <p>
+                        Registra información sobre animales
+                        que necesitan ayuda.
+                    </p>
+
+                    <a href="reportar.html"
+                       class="btn btn-primary">
+                        Crear reporte
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Consultar rescates</h3>
+
+                    <p>
+                        Consulta los rescates registrados
+                        y sus respectivos estados.
+                    </p>
+
+                    <a href="rescates.html"
+                       class="btn btn-secondary">
+                        Ver listado
+                    </a>
+                </article>
+
+            </div>
         </section>
 
-        <section aria-labelledby="resumen-refugio">
+        <section class="section"
+                 aria-labelledby="resumen-refugio">
+
             <h2 id="resumen-refugio">Resumen del refugio</h2>
 
             <p>
@@ -68,6 +89,7 @@
             </p>
 
             <h3>Estadísticas de ejemplo</h3>
+
             <ul>
                 <li>Total de rescates: 3</li>
                 <li>Rescates pendientes: 1</li>
@@ -79,15 +101,17 @@
                 Los datos son demostrativos y corresponden
                 al prototipo HTML5 del sistema.
             </p>
+
         </section>
 
     </main>
 
-    <footer>
+    <footer class="footer">
         <p>
             Sistema de Control de Rescates y Adopciones
-            - Unidad 2
+            - Unidad 3 - Actividad 6
         </p>
     </footer>
+
 </body>
 </html>

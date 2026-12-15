@@ -287,3 +287,173 @@ footer {
         font-size: 14px;
     }
 }
+
+
+
+/* =========================================
+   12. AJUSTES DE INTEGRACIÓN DEL UI KIT
+   ========================================= */
+
+/* Distribución del formulario */
+
+main form {
+    width: 100%;
+    max-width: 100%;
+}
+
+main fieldset {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Alineación de botones radio y checkbox */
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin: 0 8px 0 0;
+    vertical-align: middle;
+    accent-color: var(--color-primary);
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+    display: inline-block;
+    margin-bottom: 0;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+/* Integración de botones reutilizables */
+
+main .btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+main .btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+main .btn-danger {
+    background-color: var(--color-danger);
+    color: var(--color-white);
+}
+
+main .btn-primary:hover {
+    background-color: #14532d;
+}
+
+main .btn-secondary:hover {
+    background-color: #334155;
+}
+
+main .btn-danger:hover {
+    background-color: #991b1b;
+}
+
+/* Tablas con desplazamiento horizontal */
+
+.table-responsive,
+.tabla-responsive {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.table-responsive table,
+.tabla-responsive table {
+    min-width: 550px;
+}
+
+/* Etiquetas de estado */
+
+table .badge {
+    white-space: nowrap;
+}
+
+/* Tarjetas reutilizables */
+
+main .card {
+    min-width: 0;
+    background-color: var(--color-white);
+}
+
+main .card-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(230px, 1fr)
+    );
+    gap: var(--spacing);
+}
+
+/* Accesibilidad mediante teclado */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+/* Ajustes para tabletas */
+
+@media (max-width: 768px) {
+
+    main .card-grid {
+        grid-template-columns: repeat(
+            2, minmax(0, 1fr)
+        );
+    }
+
+    main form {
+        max-width: 100%;
+    }
+}
+
+/* Ajustes para dispositivos móviles */
+
+@media (max-width: 480px) {
+
+    main .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    main fieldset {
+        padding: 12px;
+    }
+
+    main form {
+        gap: 12px;
+    }
+
+    .table-responsive table,
+    .tabla-responsive table {
+        min-width: 500px;
+    }
+}
+
+/* Ajuste final del ancho del formulario */
+
+main form.form {
+    width: 100%;
+    max-width: 100%;
+}
+
+main form fieldset {
+    width: 100%;
+    max-width: 100%;
+}
+
+main .form-group {
+    width: 100%;
+}
+
+main fieldset fieldset {
+    margin-bottom: 20px;
+}
