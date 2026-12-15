@@ -214,3 +214,85 @@ La biblioteca constituye la base visual del Sistema de Control de Rescates y Ado
 - Unidad 3: Estilo de un documento web y diseño adaptable.
 - Actividad #5: Desarrollo de una Librería de Componentes UI.
 - Año: 2026.
+
+
+---
+
+## Actividad #6 - Diseño adaptable y Layout
+
+### Objetivo
+
+Integrar la biblioteca de componentes UI Kit en el
+Sistema de Control de Rescates y Adopciones, aplicando
+técnicas de diseño adaptable para diferentes dispositivos.
+
+### Tecnologías utilizadas
+
+- HTML5 semántico.
+- CSS3.
+- Flexbox.
+- Media Queries.
+- Visual Studio Code.
+- Git y GitHub.
+- Live Server.
+
+### Implementación del diseño adaptable
+
+Se creó el archivo ui-kit/layout.css para establecer
+la distribución y organización visual del sistema.
+
+Se integraron las hojas de estilos style.css y layout.css
+en las siguientes páginas:
+
+- index.html: página principal.
+- reportar.html: formulario de registro de rescates.
+- rescates.html: listado de rescates registrados.
+
+### Características implementadas
+
+- Encabezado y menú de navegación adaptable.
+- Distribución de elementos mediante Flexbox.
+- Tarjetas y contenedores de contenido.
+- Formularios adaptables.
+- Tablas de rescates.
+- Botones con estilos reutilizables.
+- Media Queries para diferentes tamaños de pantalla.
+- Consistencia visual entre las páginas del sistema.
+
+### Pruebas de diseño responsive
+
+Se realizaron pruebas visuales mediante las herramientas
+de desarrollo del navegador en los siguientes dispositivos:
+
+| Dispositivo | Resolución | Resultado |
+| --- | --- | --- |
+| Computadora | Escritorio | Correcto |
+| iPad Mini | 768 x 1024 px | Correcto |
+| iPhone 16 Pro | 440 x 956 px | Correcto |
+
+### Validación W3C
+
+El archivo layout.css fue evaluado mediante el
+validador oficial de CSS del W3C.
+
+- Estándar: CSS versión 3 + SVG.
+- Errores encontrados: 0.
+- Resultado: validación satisfactoria.
+
+### Control de versiones
+
+Se utilizó Git y GitHub para gestionar los cambios
+realizados durante el desarrollo de la actividad.
+
+Rama utilizada: feature/responsive-layout
+
+### Repositorio de GitHub
+
+https://github.com/LOAMLENIN/Rescates-y-Adopciones/tree/feature/responsive-layout
+
+### Conclusión
+
+La integración del UI Kit y la implementación del
+diseño adaptable permitieron mejorar la presentación,
+organización y visualización del sistema en computadoras,
+tabletas y dispositivos móviles.
