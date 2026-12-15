@@ -1,0 +1,289 @@
+/* =========================================
+   ACTIVIDAD 6 - DISEÑO ADAPTABLE Y LAYOUT
+   Sistema de Control de Rescates y Adopciones
+   ========================================= */
+
+/* 1. Estructura general */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f8;
+}
+
+/* 2. Encabezado */
+
+header {
+    background-color: #166534;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: white;
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 10px 0;
+}
+
+/* 3. Navegación con Flexbox */
+
+nav {
+    margin-top: 20px;
+    background-color: #475569;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #166534;
+}
+
+nav a:focus-visible {
+    outline: 3px solid #facc15;
+}
+
+/* 4. Contenido principal */
+
+main {
+    width: 92%;
+    max-width: 1200px;
+    margin: 25px auto;
+    flex: 1;
+}
+
+main section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 5. Distribución mediante CSS Grid */
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+main article {
+    min-width: 0;
+    background-color: #f8fafc;
+    padding: 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+}
+
+main article a {
+    display: inline-block;
+    background-color: #166534;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+main article a:hover {
+    background-color: #14532d;
+}
+
+/* 6. Formularios adaptables */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+fieldset {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #166534;
+    outline-offset: 2px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button,
+input[type="submit"] {
+    background-color: #166534;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 7. Tablas adaptables */
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    text-align: left;
+}
+
+th {
+    background-color: #166534;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+tbody tr:hover {
+    background-color: #dcfce7;
+}
+
+/* 8. Imágenes fluidas */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 9. Pie de página */
+
+footer {
+    background-color: #475569;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* 10. Media Queries para tablets */
+
+@media (max-width: 768px) {
+
+    main {
+        width: 95%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .grid-servicios {
+        grid-template-columns: 1fr;
+    }
+
+    main section {
+        padding: 18px;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+}
+
+/* 11. Media Queries para celulares */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav a {
+        text-align: center;
+    }
+
+    main {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    main section,
+    main article,
+    fieldset {
+        padding: 12px;
+    }
+
+    button,
+    input[type="submit"] {
+        width: 100%;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
